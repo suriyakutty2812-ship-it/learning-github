@@ -1,0 +1,4 @@
+Name: Suriya
+Course: IT
+Learning: Python and GitHub
+Goal: Become a software developer
